@@ -1,0 +1,108 @@
+{
+  "users": [
+    {
+      "email": "asshwkt04@gmail.com",
+      "password": "$2a$10$mYG21UIc6zbw3LaZhHbkveWz7u/Fy0WotKE.oWfTqLDm8E4cnF3j.",
+      "id": 1
+    },
+    {
+      "email": "admin@ai4jobs.com",
+      "password": "$2a$10$c6k78J1/7m65aOaYRlmP1O4B/Wm9VrOPyIQFMjJB0q4aZq1/4YUlG",
+      "name": "shawkat",
+      "id": 2
+    },
+    {
+      "email": "shawkatismailcs@gmail.com",
+      "password": "$2a$10$1FP.ZnwwqvAtZgY1OAI9d.737AIi3/c1joDxjZn0pMDaNWoqn.iHW",
+      "name": "Ali",
+      "avatar": "https://picsum.photos/800/400",
+      "id": 3
+    },
+    {
+      "email": "alwkhnol@gmail.com",
+      "password": "$2a$10$j4vKmRAx/8VpwZflLcOBiuYCfFyzjYD2ZgGrearh1J61DHxobaoy2",
+      "name": "Mohamed",
+      "avatar": "https://res.cloudinary.com/lmoebd0q/image/upload/v1786717759/klseiik6jxlcneri3bpt.png",
+      "id": 4
+    },
+    {
+      "email": "ahmed@gmail.com",
+      "password": "$2a$10$aylH2zgGuTW6itqSWLmVpOWDl7zk2sAlfki0qJOfT0Unf8qv4isEG",
+      "name": "shawkat",
+      "avatar": "https://res.cloudinary.com/lmoebd0q/image/upload/v1786720518/vzngbi8thqajao67vk8n.jpg",
+      "id": 5
+    }
+  ],
+  "posts": [
+    {
+      "title": "بسم الله الرحمن الرحيم ",
+      "description": "الحمدلله",
+      "image": "https://picsum.photos/800/400",
+      "userId": 1,
+      "id": 2,
+      "reactions": {
+        "2": "love",
+        "4": "like"
+      },
+      "comments": [
+        {
+          "id": 1786718590578,
+          "userId": 4,
+          "userName": "Mohamed",
+          "userAvatar": "https://res.cloudinary.com/lmoebd0q/image/upload/v1786717759/klseiik6jxlcneri3bpt.png",
+          "text": "احسنت",
+          "createdAt": "05:43 PM"
+        },
+        {
+          "id": 1786719484583,
+          "userId": 2,
+          "userName": "shawkat",
+          "userAvatar": "",
+          "text": "ممتاز",
+          "createdAt": "05:58 PM"
+        }
+      ]
+    },
+    {
+      "title": "انا مهندس برمجيات",
+      "description": "انا شوكت اسماعيل خريج الجامعة العربية المفتوحة و انا حاليا انهيت دورة البرمجة full stack web development",
+      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800",
+      "userId": 1,
+      "id": 3,
+      "reactions": {
+        "2": "haha",
+        "4": "wow"
+      },
+      "comments": [
+        {
+          "id": 1786718629360,
+          "userId": 4,
+          "userName": "Mohamed",
+          "userAvatar": "https://res.cloudinary.com/lmoebd0q/image/upload/v1786717759/klseiik6jxlcneri3bpt.png",
+          "text": "good luck",
+          "createdAt": "05:43 PM"
+        }
+      ]
+    },
+    {
+      "title": "جمعة مباركة ",
+      "description": "الحمدلله اليوم جميل",
+      "image": "https://picsum.photos/700/400",
+      "userId": 2,
+      "id": 4,
+      "reactions": {
+        "4": "love"
+      }
+    },
+    {
+      "title": "أول تجربة على Socialikoo 🚀",
+      "description": "سعيد جداً بتجربة المنصة الجديدة وتصميم هذا المشروع الرائع، خطوة جديدة في التطوير وبناء تطبيقات الويب الحديثة!",
+      "image": "https://picsum.photos/300/400",
+      "userId": 2,
+      "id": 5,
+      "reactions": {
+        "4": "haha"
+      }
+    }
+  ]
+}
